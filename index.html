@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Ayo Adeyemo | Portfolio</title>
+<!--
+  HOW TO EDIT THIS SITE
+  1. Open this file in a text editor (VS Code or Notepad).
+  2. Search for "EDIT" to jump to each thing you can change.
+  3. Put your pictures in the images/ folder. File names are case-sensitive on GitHub.
+  4. Save, then open index.html in your browser to check.
+  TO PUBLISH FREE: upload index.html and images/ to a GitHub repository, then go to
+  Settings > Pages > Deploy from a branch > main > / (root) > Save.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+/* EDIT colours here. --accent is the blue used across the site. */
+:root{--accent:#5e81ac;--dark:#2e3440;--text:#4c566a;--line:#e5e9f0;--side:#f5f6f8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--text);font:18px/1.65 "Source Sans 3",sans-serif}
+h1,h2,h3,.logo{font-family:"Source Serif 4",serif;color:var(--dark);line-height:1.2}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sidebar{position:fixed;inset:0 auto 0 0;width:270px;background:var(--side);padding:48px 32px;display:flex;flex-direction:column;overflow:auto}
+.sidebar h2{font-size:1.5rem}
+.sidebar>p{margin-top:8px;font-size:.95rem}
+.sidebar nav{margin-top:36px}
+.sidebar nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--dark);text-decoration:none;font-weight:600}
+.sidebar nav a:hover{color:var(--accent)}
+.social{display:flex;gap:18px;font-size:1.3rem}
+.sidebar .social{margin-top:auto;padding-top:32px}
+.main{margin-left:270px;padding:0 6vw}
+header{display:flex;justify-content:space-between;align-items:center;padding:36px 0 14px;border-bottom:4px solid var(--accent)}
+.logo{font-size:1.3rem;font-weight:700}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.banner{display:flex;gap:48px;align-items:center}
+.banner>div:first-child{flex:1}
+h1{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:12px}
+.lead{font-weight:600;color:var(--accent);margin-bottom:18px}
+.photo{width:min(280px,28vw);aspect-ratio:1;border-radius:50%}
+.photo,.thumb{position:relative;overflow:hidden;background:var(--line);display:grid;place-items:center;font-size:3rem;color:#8a96aa;flex-shrink:0}
+.photo img,.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section h2{font-size:2rem;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.thumb{width:100%;aspect-ratio:16/10}
+.button{margin-top:auto;border:2px solid var(--accent);padding:8px 18px;text-decoration:none;font-weight:600;border-radius:4px}
+.button:hover{background:var(--accent);color:#fff}
+.contact{list-style:none}
+.contact li{padding:8px 0;overflow-wrap:anywhere}
+.contact i{width:32px;color:var(--accent)}
+footer{padding:32px 0;font-size:.9rem}
+.menu{display:none}
+@media(max-width:1200px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){
+ .sidebar{transform:translateX(-100%);visibility:hidden;transition:.2s;z-index:2}
+ .sidebar.open{transform:none;visibility:visible}
+ .main{margin:0;padding:0 24px}
+ .menu{display:block;position:fixed;bottom:20px;right:20px;z-index:3;width:52px;height:52px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:1.3rem}
+ .banner{flex-direction:column-reverse;align-items:flex-start}
+ .photo{width:200px;align-self:center}
+}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sidebar{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar" id="sidebar">
+  <!-- EDIT: your name and job title -->
+  <h2>Paul Ayo Adeyemo</h2>
+  <p>Data Analyst skilled in Excel, SQL, dbt, Power BI and Tableau</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <!-- EDIT: social links. Change the address inside href="...". These also appear in the top bar below. -->
+  <div class="social">
+    <a href="https://linkedin.com/in/pauladeyemo1" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://github.com/pauladeyemo" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="mailto:adeyemopaul12@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+</aside>
+<button class="menu" aria-label="Open or close menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+
+<div class="main">
+  <header>
+    <div class="logo">Portfolio</div>
+    <!-- EDIT: top bar social links (keep them the same as the sidebar) -->
+    <div class="social">
+      <a href="https://linkedin.com/in/pauladeyemo1" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/pauladeyemo" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:adeyemopaul12@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT / BANNER ===== -->
+  <section class="banner" id="about">
+    <div>
+      <h1>Paul Ayo Adeyemo</h1>
+      <p class="lead">Data Analyst skilled in Excel, SQL, dbt, Power BI and Tableau</p>
+      <!-- EDIT: your bio. Change only the words between <p> and </p>. -->
+      <p>I am a Data Analyst and ML Engineer with over 4 years of experience transforming data into actionable business insights and building technology-driven solutions. I work with Excel, SQL, Power BI, Tableau, Python, PostgreSQL, and AI/RAG technologies, with experience in data analytics, reporting automation, data engineering, and software testing. I also have a passion for teaching and mentoring, having trained over 200 students in data analytics. I am open to Data Analyst, BI Analyst, Analytics Engineering, ML Engineering, and Software Testing opportunities, as well as freelance projects, consulting engagements, and collaborations where I can help businesses solve problems through data and technology.</p>
+    </div>
+    <div class="photo">
+      <i class="fa-solid fa-user"></i>
+      <!-- EDIT PROFILE PHOTO: save a square photo as images/profile.jpg. It appears automatically.
+           Until then, the person icon shows. -->
+      <img src="images/profile.jpg" alt="Paul Ayo Adeyemo" onerror="this.remove()">
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <!-- TO ADD A PROJECT: copy everything from "CARD START" to "CARD END",
+           paste it directly below "CARD END", then edit the copy.
+           Cards arrange themselves into rows automatically. -->
+
+      <!-- CARD START -->
+      <article class="card">
+        <div class="thumb">
+          <i class="fa-solid fa-chart-column"></i>
+          <!-- EDIT PROJECT IMAGE: save it as images/project1.jpg (wide images work best).
+               For another card, use a new name such as images/project2.jpg. -->
+          <img src="images/project1.jpg" alt="Project screenshot" onerror="this.remove()">
+        </div>
+        <!-- EDIT PROJECT TITLE -->
+        <h3>Demo project: sales dashboard</h3>
+        <!-- EDIT PROJECT DESCRIPTION: say what problem you solved, which tools you used and the result. -->
+        <p>A sample card. Replace this with a short description of a real project, the tools you used and what it showed.</p>
+        <!-- EDIT PROJECT LINK: replace # with the full address, e.g. https://github.com/pauladeyemo/your-project -->
+        <a class="button" href="#">View Project</a>
+      </article>
+      <!-- CARD END -->
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <!-- EDIT EMAIL: change it in both places on this line -->
+      <li><i class="fa-solid fa-envelope"></i><a href="mailto:adeyemopaul12@gmail.com">adeyemopaul12@gmail.com</a></li>
+      <!-- EDIT LINKEDIN -->
+      <li><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/in/pauladeyemo1" target="_blank" rel="noopener">linkedin.com/in/pauladeyemo1</a></li>
+      <!-- EDIT LOCATION -->
+      <li><i class="fa-solid fa-location-dot"></i>Lagos, Nigeria</li>
+    </ul>
+  </section>
+
+  <!-- EDIT FOOTER: the year updates by itself -->
+  <footer>&copy; <span id="year">2026</span> Paul Ayo Adeyemo. All rights reserved.</footer>
+</div>
+
+<script>
+// No editing needed below. This sets the year and runs the mobile menu.
+document.getElementById('year').textContent = new Date().getFullYear();
+const side = document.getElementById('sidebar'), btn = document.querySelector('.menu');
+function setMenu(open){ side.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+btn.addEventListener('click', () => setMenu(!side.classList.contains('open')));
+side.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+</script>
+</body>
+</html>
